@@ -1,0 +1,188 @@
+[
+  {
+    "key": "INT-01",
+    "title": "Capacidad Instalada",
+    "files": [
+      {
+        "id": "c9d3e6c6b92b4614ab03c0758eb6b404",
+        "name": "Catálogo Bibliográfico Accesible – Póster (1).pdf",
+        "path": "D:\\gestion documental\\data\\internal_docs\\INT-01 - c9d3e6c6 - Catálogo Bibliográfico Accesible – Póster (1).pdf",
+        "uploaded_at": "2026-11-24T15:36:14",
+        "expires_on": "2026-11-27"
+      }
+    ]
+  },
+  {
+    "key": "INT-02",
+    "title": "Análisis de suficiencia del talento humano",
+    "files": [
+      {
+        "id": "804ab943a113467bbf0e7b9791952f1e",
+        "name": "Catálogo Bibliográfico Accesible – Póster.pdf",
+        "path": "D:\\gestion documental\\data\\internal_docs\\INT-02 - 804ab943 - Catálogo Bibliográfico Accesible – Póster.pdf",
+        "uploaded_at": "2026-11-24T15:45:19",
+        "expires_on": "2027-01-14"
+      },
+      {
+        "id": "2e0104fb58894fdea12de2c07be6c4aa",
+        "name": "Póster.pdf",
+        "path": "D:\\gestion documental\\data\\internal_docs\\INT-02 - 2e0104fb - Póster.pdf",
+        "uploaded_at": "2026-11-24T15:45:26",
+        "expires_on": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "key": "INT-03",
+    "title": "Plan de mantenimiento de equipos biomédicos",
+    "files": []
+  },
+  {
+    "key": "INT-04",
+    "title": "Plan de mantenimiento de equipos de cómputo",
+    "files": []
+  },
+  {
+    "key": "INT-05",
+    "title": "Plan de mantenimiento de equipos de refrigeración",
+    "files": []
+  },
+  {
+    "key": "INT-06",
+    "title": "Plan de mantenimiento de la infraestructura",
+    "files": []
+  },
+  {
+    "key": "INT-07",
+    "title": "Plan de mantenimiento de tanques de almacenamiento",
+    "files": []
+  },
+  {
+    "key": "INT-08",
+    "title": "Plan de mantenimiento de equipos de comunicaciones",
+    "files": []
+  },
+  {
+    "key": "INT-09",
+    "title": "Licencia de funcionamiento del equipo de rayos X",
+    "files": []
+  },
+  {
+    "key": "INT-10",
+    "title": "Licencia de funcionamiento del equipo de rayos X odontológico",
+    "files": []
+  },
+  {
+    "key": "INT-11",
+    "title": "Concepto sanitario",
+    "files": []
+  },
+  {
+    "key": "INT-12",
+    "title": "Análisis de suficiencia de equipos biomédicos",
+    "files": []
+  },
+  {
+    "key": "INT-13",
+    "title": "Certificado de ingenieros del software",
+    "files": []
+  },
+  {
+    "key": "INT-14",
+    "title": "Resolución de medicamentos de control especial",
+    "files": []
+  },
+  {
+    "key": "INT-15",
+    "title": "Programa de seguridad del paciente",
+    "files": []
+  },
+  {
+    "key": "INT-16",
+    "title": "Convenios de interdependencia",
+    "files": []
+  },
+  {
+    "key": "INT-17",
+    "title": "Contratos con EAPB",
+    "files": []
+  },
+  {
+    "key": "INT-18",
+    "title": "Acta de adopción de prácticas seguras",
+    "files": []
+  },
+  {
+    "key": "INT-19",
+    "title": "Acta de adopción de guías de práctica clínica",
+    "files": []
+  },
+  {
+    "key": "INT-20",
+    "title": "Políticas institucionales",
+    "files": []
+  },
+  {
+    "key": "INT-21",
+    "title": "Actas de conformación de comités institucionales",
+    "files": []
+  },
+  {
+    "key": "INT-22",
+    "title": "Inscripción en el RELAB",
+    "files": []
+  },
+  {
+    "key": "INT-23",
+    "title": "Licencia de construcción y planos",
+    "files": []
+  },
+  {
+    "key": "INT-24",
+    "title": "Certificado de bomberos",
+    "files": []
+  },
+  {
+    "key": "INT-25",
+    "title": "Certificado del mantenimiento de la red de gases",
+    "files": [
+      {
+        "id": "f2d19c7fb56c41419e013d3328639f20",
+        "name": "Guion del video 6 integrantes, 15 minutos.pdf",
+        "path": "D:\\gestion documental\\data\\internal_docs\\INT-25 - f2d19c7f - Guion del video 6 integrantes, 15 minutos.pdf",
+        "uploaded_at": "2026-11-24T16:17:07",
+        "expires_on": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "key": "INT-26",
+    "title": "Certificado del mantenimiento del ascensor",
+    "files": []
+  },
+  {
+    "key": "INT-27",
+    "title": "Certificado de habilitación",
+    "files": []
+  },
+  {
+    "key": "INT-28",
+    "title": "Portafolio de servicios",
+    "files": []
+  },
+  {
+    "key": "INT-29",
+    "title": "Distintivos de habilitación",
+    "files": []
+  },
+  {
+    "key": "INT-30",
+    "title": "Estudio de suelo",
+    "files": []
+  },
+  {
+    "key": "INT-31",
+    "title": "Documentos financieros",
+    "files": []
+  }
+]

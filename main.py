@@ -1,6 +1,10 @@
-from ums_documental.ui import DocumentManagementApp
+try:
+    from ums_documental.app_window import run_application
+except ModuleNotFoundError as error:
+    if error.name == "PyQt6":
+        raise SystemExit("Falta PyQt6. Instala las dependencias con: python -m pip install -r requirements.txt") from error
+    raise
 
 
 if __name__ == "__main__":
-    app = DocumentManagementApp()
-    app.mainloop()
+    raise SystemExit(run_application())

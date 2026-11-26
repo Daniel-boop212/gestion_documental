@@ -53,13 +53,14 @@ def export_acta_pdf(document, kind, destination, organization=None):
 
     story = [header, Spacer(1, 0.2 * cm)]
 
+    responsible_label = "Responsable" if kind == "socialization" else "Responsable de aprobación"
     rows = [
         ("Código del documento", document.get("code", "")),
         ("Nombre del documento", document.get("name", "")),
         ("Servicio", service["name"] if service else document.get("service_code", "")),
         ("Tipo documental", document_type["name"] if document_type else document.get("document_type_code", "")),
         ("Fecha del acta", acta.get("date", "")),
-        ("Responsable de aprobación", acta.get("approval_responsible", "")),
+        (responsible_label, acta.get("approval_responsible", "")),
         ("Responsable de implementación", acta.get("implementation_responsible", "")),
     ]
     table = Table(
@@ -80,7 +81,8 @@ def export_acta_pdf(document, kind, destination, organization=None):
 
     signature_path = acta.get("signature_path")
     if signature_path and Path(signature_path).exists():
-        story.extend([Spacer(1, 0.7 * cm), Paragraph("Firma del responsable de aprobación", heading)])
+        signature_label = "Firma del responsable" if kind == "socialization" else "Firma del responsable de aprobación"
+        story.extend([Spacer(1, 0.7 * cm), Paragraph(signature_label, heading)])
         signature = Image(signature_path)
         signature._restrictSize(8 * cm, 3.5 * cm)
         story.append(signature)

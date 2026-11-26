@@ -1,8 +1,11 @@
 import json
+import hashlib
+import hmac
+import os
 import sys
 from pathlib import Path
 
-from .catalogs import SERVICES, find_service, service_label
+from .catalogs import SERVICES
 
 
 def app_base_dir():
@@ -30,13 +33,31 @@ def default_passwords():
 def load_passwords():
     DATA_DIR.mkdir(exist_ok=True)
     defaults = default_passwords()
+    file_exists = PASSWORDS_FILE.exists()
     data = _read_json(PASSWORDS_FILE, defaults)
     data.setdefault("admin", defaults["admin"])
+    # Legacy installs already have credentials; only a genuinely fresh profile
+    # should enter the one-time administrator setup flow.
+    data.setdefault("setup_complete", file_exists)
     services = data.setdefault("services", {})
     for code, password in defaults["services"].items():
         services.setdefault(code, password)
     save_passwords(data)
     return data
+
+
+def initial_setup_required():
+    return not bool(load_passwords().get("setup_complete", True))
+
+
+def complete_initial_setup(admin_password):
+    if not initial_setup_required():
+        raise ValueError("La configuración inicial ya se completó.")
+    validate_password(admin_password)
+    data = load_passwords()
+    data["admin"] = admin_password
+    data["setup_complete"] = True
+    save_passwords(data)
 
 
 def save_passwords(data):
@@ -64,13 +85,29 @@ def verify_login(role, password, service_code=None):
     return False
 
 
+def password_hash(password):
+    salt = os.urandom(16)
+    digest = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, 240000)
+    return f"pbkdf2_sha256${salt.hex()}${digest.hex()}"
+
+
+def verify_user_password(user, password):
+    try:
+        algorithm, salt, expected = user.get("password_hash", "").split("$", 2)
+        actual = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), bytes.fromhex(salt), 240000).hex()
+        return algorithm == "pbkdf2_sha256" and hmac.compare_digest(actual, expected)
+    except (ValueError, TypeError):
+        return False
+
+
+def validate_password(password):
+    if len(password) < 8 or not any(char.isalpha() for char in password) or not any(char.isdigit() for char in password):
+        raise ValueError("La contraseña debe tener al menos 8 caracteres, una letra y un número.")
+
+
 def password_rows():
     data = load_passwords()
-    rows = [("admin", "Administrador", data.get("admin", ""))]
-    for service in SERVICES:
-        code = service["code"]
-        rows.append((code, service_label(find_service(code)), data.get("services", {}).get(code, "")))
-    return rows
+    return [("admin", "Administrador", data.get("admin", ""))]
 
 
 def update_passwords(admin_password, service_passwords):

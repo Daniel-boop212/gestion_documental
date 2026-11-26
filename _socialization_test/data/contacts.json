@@ -1,0 +1,11 @@
+[
+  {
+    "id": "145aec8e-f541-4c43-91b7-c182d35a7184",
+    "name": "Ana Prueba",
+    "email": "ana@example.com",
+    "role": "Calidad",
+    "active": true,
+    "created_at": "2026-11-15T08:03:17",
+    "updated_at": "2026-11-15T08:03:17"
+  }
+]

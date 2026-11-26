@@ -1,0 +1,11 @@
+[
+  {
+    "id": "2df5bbf6-d0ab-45d6-93ef-77dee199ebcc",
+    "username": "migajera",
+    "name": "keren",
+    "service_code": "HS",
+    "password_hash": "pbkdf2_sha256$3d00e1fc1202d56af99d08904a4b1201$24a058bbf8f8736bc19e845c133bc90bafbf0fed0117291532a16d614fb8da85",
+    "active": true,
+    "created_at": "2026-11-25T11:11:22"
+  }
+]
